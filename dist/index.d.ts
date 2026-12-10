@@ -1,0 +1,9 @@
+import { a as SafeDomainOptions, b as SafeDocument, S as SafeDomain } from './types-Ds-pknrz.js';
+export { D as DeclarativeListenerOptions, E as EventCleanup, c as EventHandler, F as FormattingTag, H as Hardener, d as HeadingLevel, L as ListType, P as PublicEventType, e as SafeAnchorElement, f as SafeAudioElement, g as SafeButtonElement, h as SafeCanvasElement, i as SafeContainerElement, j as SafeDescriptionListElement, k as SafeDetailsElement, l as SafeDialogElement, m as SafeDocumentOptions, n as SafeElement, o as SafeEvent, p as SafeEventBase, q as SafeEventKind, r as SafeEventTargetSnapshot, s as SafeFieldsetElement, t as SafeFocusEvent, u as SafeGenericEvent, v as SafeImageElement, w as SafeInputElement, x as SafeInputEvent, y as SafeKeyboardEvent, z as SafeLabelElement, A as SafeListElement, B as SafeMeterElement, C as SafeModifierSnapshot, G as SafeMouseEvent, I as SafeOptgroupElement, J as SafeOptionElement, K as SafeOutputElement, M as SafePointerEvent, N as SafeProgressElement, O as SafeSelectElement, Q as SafeSourceElement, R as SafeStyle, T as SafeStyleSheet, U as SafeTableCellElement, V as SafeTableHeaderCellElement, W as SafeTextNode, X as SafeTextareaElement, Y as SafeTouchEvent, Z as SafeTouchSnapshot, _ as SafeTrackElement, $ as SafeVideoElement, a0 as SafeVoidElement, a1 as TreeOperations } from './types-Ds-pknrz.js';
+export { S as SafeDOMError, a as SafeDOMErrorCode, b as SafeStylePolicy, c as SafeURLDecision, d as SafeURLPolicy, U as URLProtocol, e as URLSink, f as URLSinkPolicy, g as createStylePolicy, h as createURLPolicy, i as isSafeDOMError } from './policies-iBH_tSTz.js';
+import './validators.js';
+
+declare function createSafeDomain(document: Document, options?: SafeDomainOptions): SafeDomain;
+declare function createSafeDocument(root: Element | ShadowRoot, options?: SafeDomainOptions): SafeDocument;
+
+export { SafeDocument, SafeDomain, SafeDomainOptions, createSafeDocument, createSafeDomain };
